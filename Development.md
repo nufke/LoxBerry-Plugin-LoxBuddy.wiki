@@ -1,5 +1,3 @@
-# Development
-
 This page contains information on the development approach and the software architecture for this App.
 
 ## Coding Style
