@@ -10,7 +10,7 @@ The [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.
 
 The image below gives an overview of the App software architecture
 
-<img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/pwa-architecture.svg">
+<img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/sw-architecture.svg">
 
 The App uses the concept of an *observable store*, to manage the overall App state. A custom, small and simple [RxJS](https://angular.io/guide/rx-library)-based implementation has been realized, without the use of any external packags or dependecies such as [NgRx](https://v7.ngrx.io/guide/store). Of course this has the disadvantage that there are no bindings to DevTools, but for this simple App it was not a requirement.
 
