@@ -2,7 +2,7 @@
 
 [Development environment and build flow](./Development-environment-and-build-flow)
 
-[Development](./Development)
+[Software architecture and coding style](./Software-architecture-and-coding-style)
 
 [Example](./Example)
 <!--
