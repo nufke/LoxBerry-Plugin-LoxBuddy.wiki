@@ -1,6 +1,6 @@
 # LoxBuddy wiki
 
-[Build flow](./Build-flow)
+[Development environment and build flow](./Development-environment-and-build-flow)
 
 [Development](./Development)
 
