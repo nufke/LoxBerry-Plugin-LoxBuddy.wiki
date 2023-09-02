@@ -3,13 +3,9 @@
 [App configuration and usage](./app-configuration-and-usage)
 
 [Software architecture and coding style](./Software-architecture-and-coding-style)
-<!--
+
 [Example](./Example)
 
-[JSON data model](./JSON-data-model)
-
-[MQTT API](./MQTT-API)
+[Status](./Status)
 
 [Screenshots](./Screenshots)
--->
-[Status](./Status)
