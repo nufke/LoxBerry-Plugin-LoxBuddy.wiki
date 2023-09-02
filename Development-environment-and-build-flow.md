@@ -1,6 +1,6 @@
 This page describes the development environment and build flow. 
 
-## Install packages
+## Environment setup
 
 It is recommended to use a Linux or Windows PC and install the following packages: `nodejs`, `Ionic`, `Angular` and `http-server`:
  
