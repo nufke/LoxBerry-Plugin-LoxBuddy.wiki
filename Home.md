@@ -4,8 +4,4 @@
 
 [Software architecture and coding style](./Software-architecture-and-coding-style)
 
-[Example](./Example)
-
 [Status](./Status)
-
-[Screenshots](./Screenshots)
