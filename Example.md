@@ -1,0 +1,64 @@
+This simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure:
+
+```json
+{
+    "msInfo": {
+        "serialNr": "1234567890"
+    },
+    "controls": {
+        "babf08a4-54ad-11ee-8c99-0242ac120002": {
+            "name": "Example Switch",
+            "type": "Switch",
+            "uuidAction": "babf08a4-54ad-11ee-8c99-0242ac120002",
+            "room": "babf0b56-54ad-11ee-8c99-0242ac120002",
+            "cat": "0f5ad681-0015-1ff9-ffff9fbd670c23f7",
+            "defaultRating": 0,
+            "isFavorite": true,
+            "isSecured": false,
+            "defaultIcon": null,
+            "restrictions": 0,
+            "details": {
+                "jLockable": false,
+                "type": 71
+            },
+            "states": {
+                "active": "babf1c40-54ad-11ee-8c99-0242ac120002"
+            }
+        }
+    },
+    "rooms": {
+        "babf0b56-54ad-11ee-8c99-0242ac120002": {
+            "uuid": "babf0b56-54ad-11ee-8c99-0242ac120002",
+            "name": "Example Room",
+            "image": "IconsFilled/sofa-1.svg",
+            "defaultRating": 10,
+            "isFavorite": false,
+            "type": 4,
+            "color": "#69C350"
+        }
+    },
+    "cats": {
+        "0f5ad681-0015-1ff9-ffff9fbd670c23f7": {
+            "uuid": "0f5ad681-0015-1ff9-ffff9fbd670c23f7",
+            "name": "Example Category",
+            "image": "IconsFilled/lightbulb-3.svg",
+            "defaultRating": 0,
+            "isFavorite": false,
+            "type": "undefined",
+            "color": "#E4354A"
+        }
+    }
+}
+```
+
+To get the control in the App, publish this JSON structure as string to the MQTT topic as defined in the LoxBuddy settings (e.g. `loxone`). 
+
+```
+loxone/1234567890/structure <json-structure>
+```
+
+To publish this message, you can use any MQTT client, for example Node-RED.
+
+After this, you should see the control in LoxBuddy, as shown in the screenshot below:
+
+<img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/screenshot_example.png" style="width:150px;">
