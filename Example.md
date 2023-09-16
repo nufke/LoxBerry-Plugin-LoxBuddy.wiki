@@ -1,4 +1,6 @@
-This simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure:
+This simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure.
+
+## Create the JSON structure
 
 ```json
 {
@@ -51,14 +53,26 @@ This simple example below defines a control for the LoxBuddy App. The concept is
 }
 ```
 
+## Publish the JSON structure over MQTT
+
 To get the control in the App, publish this JSON structure as string to the MQTT topic as defined in the LoxBuddy settings (e.g. `loxone`). 
 
 ```
 loxone/1234567890/structure <json-structure>
 ```
 
-To publish this message, you can use any MQTT client, for example Node-RED.
+To publish this message, you can use any MQTT client, for example Node-RED. Note that the serial number of you Miniserver should match with the sub-topic should 
 
 After this, you should see the control in LoxBuddy, as shown in the screenshot below:
 
-<img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/screenshot_example.png" style="width:150px;">
+<img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/screenshot_example.png" width="350">
+
+## App publishes control state changes
+
+LoxBuddy will publish a control state change over MQTT as follows:
+
+```
+loxone/1234567890/babf08a4-54ad-11ee-8c99-0242ac120002/cmd On
+```
+
+In case Lox2MQTT is used, this message is used to control your Miniserver with serial ID `1234567890` to change the state of control with ID `babf08a4-54ad-11ee-8c99-0242ac120002`. Alternatively, you can use another MQTT client (e.g. Node-RED) to retreive the message to control another device.
