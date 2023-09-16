@@ -67,7 +67,7 @@ After publising, you should see the control in LoxBuddy, as shown in the screens
 
 <img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/screenshot_example.png" width="350">
 
-## App publishes control state changes
+## LoxBuddy publishes control state changes
 
 LoxBuddy will publish a control state change over MQTT as follows:
 
@@ -77,4 +77,15 @@ loxone/1234567890/babf08a4-54ad-11ee-8c99-0242ac120002/cmd On
 
 In case Lox2MQTT is used, this message is used to control your Miniserver with serial ID `1234567890` and changes the state of control with ID `babf08a4-54ad-11ee-8c99-0242ac120002`. Alternatively, you can use another MQTT client (e.g. Node-RED) to retreive the message to control another device. 
 
-Note that LoxBuddy updates the control status text and icon color in the user interface based on the retrieved state change. So in case the text or icon color does not change, it means that the receiving end (e.g. Miniserver or Node-RED) did not process the message and acknowledge the state change.
+## LoxBuddy subscribing to control state changes
+
+LoxBuddy updates the control states based on incoming MQTT messages, where each control state has a unique ID. In the example above, the switch state uses ID `babf1c40-54ad-11ee-8c99-0242ac120002`. To switch on the switch over MQTT, the following message should be send:
+
+```
+loxone/1234567890/babf1c40-54ad-11ee-8c99-0242ac120002 1
+```
+
+This will toggle the switch in the LoxBuddy user interface, and it will also update the color of the icon.
+
+Note that LoxBuddy will only update the control state, text and icon color based on **incoming messages**. So in case a control is changed in the App manually, and the other control elements are not updated, it means that communcation with the receiving end (e.g. Miniserver or Node-RED) did not process the message and acknowledge the state change by sending it back over MQTT.
+
