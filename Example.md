@@ -13,7 +13,7 @@ The simple example below defines a control for the LoxBuddy App. The concept is 
             "type": "Switch",
             "uuidAction": "babf08a4-54ad-11ee-8c99-0242ac120002",
             "room": "babf0b56-54ad-11ee-8c99-0242ac120002",
-            "cat": "0f5ad681-0015-1ff9-ffff9fbd670c23f7",
+            "cat": "babf0ca0-54ad-11ee-8c99-0242ac120002",
             "defaultRating": 0,
             "isFavorite": true,
             "isSecured": false,
@@ -40,8 +40,8 @@ The simple example below defines a control for the LoxBuddy App. The concept is 
         }
     },
     "cats": {
-        "0f5ad681-0015-1ff9-ffff9fbd670c23f7": {
-            "uuid": "0f5ad681-0015-1ff9-ffff9fbd670c23f7",
+        "babf0ca0-54ad-11ee-8c99-0242ac120002": {
+            "uuid": "babf0ca0-54ad-11ee-8c99-0242ac120002",
             "name": "Example Category",
             "image": "IconsFilled/lightbulb-3.svg",
             "defaultRating": 0,
