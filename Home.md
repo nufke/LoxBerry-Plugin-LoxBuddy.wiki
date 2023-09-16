@@ -2,6 +2,8 @@
 
 [App configuration and usage](./app-configuration-and-usage)
 
+[Example](./Example)
+
 [Software architecture and coding style](./Software-architecture-and-coding-style)
 
 [Status](./Status)
