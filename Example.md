@@ -1,4 +1,4 @@
-The simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure.
+The simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure (`LoxAPP3.json`).
 
 ## Create the JSON structure
 
