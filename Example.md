@@ -1,4 +1,4 @@
-This simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure.
+The simple example below defines a control for the LoxBuddy App. The concept is based on the Loxone Miniserver JSON structure.
 
 ## Create the JSON structure
 
@@ -55,15 +55,15 @@ This simple example below defines a control for the LoxBuddy App. The concept is
 
 ## Publish the JSON structure over MQTT
 
-To get the control in the App, publish this JSON structure as string to the MQTT topic as defined in the LoxBuddy settings (e.g. `loxone`). 
+To get the control in the App, publish the JSON structure as string to the MQTT topic as defined in the LoxBuddy settings (e.g. `loxone`). 
 
 ```
 loxone/1234567890/structure <json-structure>
 ```
 
-To publish this message, you can use any MQTT client, for example Node-RED. Note that the serial number of you Miniserver should match with the sub-topic should 
+To publish this message, you can use any MQTT client, for example Node-RED. Note that the serial number of your Miniserver (`msInfo.serialNr`) should match with the sub-topic used.
 
-After this, you should see the control in LoxBuddy, as shown in the screenshot below:
+After publising, you should see the control in LoxBuddy, as shown in the screenshot below:
 
 <img src="https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/blob/main/docs/screenshot_example.png" width="350">
 
@@ -75,4 +75,6 @@ LoxBuddy will publish a control state change over MQTT as follows:
 loxone/1234567890/babf08a4-54ad-11ee-8c99-0242ac120002/cmd On
 ```
 
-In case Lox2MQTT is used, this message is used to control your Miniserver with serial ID `1234567890` to change the state of control with ID `babf08a4-54ad-11ee-8c99-0242ac120002`. Alternatively, you can use another MQTT client (e.g. Node-RED) to retreive the message to control another device.
+In case Lox2MQTT is used, this message is used to control your Miniserver with serial ID `1234567890` and changes the state of control with ID `babf08a4-54ad-11ee-8c99-0242ac120002`. Alternatively, you can use another MQTT client (e.g. Node-RED) to retreive the message to control another device. 
+
+Note that LoxBuddy updates the control status text and icon color in the user interface based on the retrieved state change. So in case the text or icon color does not change, it means that the receiving end (e.g. Miniserver or Node-RED) did not process the message and acknowledge the state change.
