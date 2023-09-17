@@ -43,8 +43,8 @@ After sending the structure, you should see all control elements in the LoxBuddy
 
 Follow these steps for an installation on Android-based devices:
 
- * On your Android device, open Chrome Chrome.
- * Open the LoxBuddy webpage via `https://<loxberry-url>:4000`.
+ * On your Android device and open the Chrome browser.
+ * Open the LoxBuddy webpage at `https://<loxberry-url>:4000`.
  * Open the Chrome menu and select *Install*.
  * Follow the on-screen instructions.
 
