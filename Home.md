@@ -9,3 +9,5 @@
 [Software architecture and coding style](./Software-architecture-and-coding-style)
 
 [Supported platforms/browsers](Supported-platforms-browsers)
+
+[FAQ](./FAQ)
