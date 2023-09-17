@@ -1,4 +1,4 @@
-Although not fully tested, LoXBuddy should work on the following platforms/browsers:
+Although not fully tested, LoxBuddy should work on the following platforms/browsers:
 
 ## Mobile platforms/browsers
 
