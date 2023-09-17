@@ -8,4 +8,8 @@ A: Open the LoxBuddy App in a Desktop browser first, and hit `F12` to open the D
 
 A: Clear the cache (site data) in your browser and reload the page.
 
+**Q: Some controls are incomplete or non-functional**
+
+ * A: Check the [Status](https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/wiki/Status) page which controls are available and supported. Alternat
+
 [Issue]: https://github.com/nufke/LoxBerry-Plugin-LoxBuddy/issues.
