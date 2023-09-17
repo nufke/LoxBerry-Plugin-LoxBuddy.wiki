@@ -1,9 +1,10 @@
-[Development environment and build flow](./Development-environment-and-build-flow)
-
-[App configuration and usage](./app-configuration-and-usage)
+[Getting started](./Getting-started)
 
 [Example](./Example)
 
+[Status](./Status)
+
+[Development environment and build flow](./Development-environment-and-build-flow)
+
 [Software architecture and coding style](./Software-architecture-and-coding-style)
 
-[Status](./Status)
