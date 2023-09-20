@@ -1,4 +1,4 @@
-This page describes the development environment and build flow. 
+This page describes the development environment, build flow and deployment process. 
 
 ## Development environment setup
 
