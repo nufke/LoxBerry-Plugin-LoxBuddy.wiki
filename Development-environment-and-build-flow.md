@@ -54,3 +54,13 @@ Copy the content generated in `webfrontend/html/www` and its subdirectories to t
  
 In addition, you need to copy the Miniserver icon files (e.g. `images.zip` and `IconLibrary.zip`) to the LoxBerry directory `/opt/loxberry/webfrontend/html/plugins/loxbuddy/www/assets/icons/svg`.
 
+You can also test the production build in your development environment:
+```
+cd LoxBerry-Plugin-LoxBuddy/bin/
+ionic build --prod
+http-server -p 8200 ../webfrontend/html/www
+```
+
+The LoxBuddy App is now accessible for testing via a web-browser at `http://localhost:8200`.
+
+*Note: Since this is the production version, the PWA requires secure connections (HTTPS, WSS).*
