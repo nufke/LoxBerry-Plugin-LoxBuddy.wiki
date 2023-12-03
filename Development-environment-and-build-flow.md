@@ -35,7 +35,9 @@ ionic serve
 
 The LoxBuddy App is now accessible for testing via a web-browser at `http://localhost:8100`.
 
-*Note: for development purposes, a local (unsecure) HTTP connection is allowed. However, when deploying the PWA to a production environment, a secure HTTPS connection is mandatory*
+*Note 1: For development purposes, local (unsecure) connections are allowed (i.e. HTTP and WS). However, when deploying the PWA to a production environment, secure connections are mandatory (HTTPS, WSS).*
+
+*Note 2: It is recommended to use Chrome as web-browser, and open Chrome DevTools using F12 to see the program execution in the Console, etc.*
 
 ## Deployment to LoxBerry
 
