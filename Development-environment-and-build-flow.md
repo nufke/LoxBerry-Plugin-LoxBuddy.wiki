@@ -2,7 +2,7 @@ This page describes the development environment, build flow and deployment proce
 
 ## Development environment setup
 
-Note: It is recommended to use a powerful Linux or Windows PC for the development of LoxBuddy, which is based on the [Ionic Framework](https://ionicframework.com/) and [Angular](https://angular.io/) libraries. The resources available on a Raspberry PI are considered insuffient to be used as development platform.
+**Important: It is recommended to use a powerful Linux or Windows PC for the development of LoxBuddy, which is based on the [Ionic Framework](https://ionicframework.com/) and [Angular](https://angular.io/) libraries. The resources available on a Raspberry PI are considered insuffient to be used as development platform.**
 
 Install the following packages: `nodejs`, `Ionic`, `Angular` and `http-server`:
  
