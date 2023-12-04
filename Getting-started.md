@@ -6,7 +6,7 @@ Note: If you prefer to use the latest development version, check [this page](htt
 
 ## Setup secure connections
 
-As the LoxBuddy plugin deploys a Progressive Web App (PWA) on your LoxBerry, it is required that all connections from and to the App are secure using SSL/TLS. This means that the communication with LoxBerry should use `HTTPS` to render the page content and `WSS` to establish a secure websocket connection over MQTT.
+As the LoxBuddy plugin deploys a Progressive Web App (PWA) on your LoxBerry, it is required that all connections from and to the App are secure using SSL/TLS. This means that the communication with LoxBerry should use `HTTPS` to render page content and `WSS` to establish a secure websocket connection over MQTT.
 
 Therefore it is required to install LoxBerry's root CA certificate (`cacert.cer`) as trusted certificate on each device that will communicate with LoxBuddy. You can download the LoxBerry certificate under the menu `LoxBerry Services > Webserver options`.
 
@@ -14,7 +14,7 @@ After installation of the certificate, you should be able to access LoxBuddy via
 
 ## LoxBuddy App configuration
 
-When the LoxBuddy page appears in your browser, it will first show an empty home page. Next step is to configure the MQTT server settings. Open the menu `Settings` and specify the MQTT server IP address (most probably your LoxBerry IP address), the secure MQTT server websocket port, username and password. If necessary, check the MQTT widget settings on your LoxBerry. In addition, you need to subscribe to a topic (e.g. `loxone`) to receive the Loxone Miniserver structure and control state changes.
+When the LoxBuddy page appears in your browser, it will first show an empty home page. Next step is to configure the MQTT server settings. Open the App menu `MQTT Configuration` and specify the MQTT server IP address (most probably your LoxBerry IP address), the secure MQTT server websocket port, username and password. If necessary, check the MQTT widget settings on your LoxBerry. In addition, you need to subscribe to a topic (e.g. `loxone`) to receive the Loxone Miniserver structure and control state changes.
 
 *Example:*
 
